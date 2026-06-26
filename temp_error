@@ -1,0 +1,1 @@
+sudo rm -rf /tmp/* && sudo mount -o remount,size=2G /tmp && sudo systemctl restart jenkins && df -h /tmp
